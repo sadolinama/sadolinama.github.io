@@ -51,4 +51,4 @@ The Tableau dashboard provides:
 
 ## 👤 Author
 **Samuel Adolinama**  
-Data Analyst | Applied Statistics
+Data Scientist & Data Analyst | Applied Statistics
